@@ -1,0 +1,13 @@
+interface:
+  display_name: 影视解说增量创作
+  short_description: 从人物、剧情和跨场关系找全值得写的故事，挖出配角的选择，最后决定如何分篇
+  default_prompt: 用 $write-drama-recap 把这份材料里值得写的人物、事件和跨场联系都展开，告诉我从哪里写、哪里加信息、怎样接回剧情，最后再建议怎么分篇。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
